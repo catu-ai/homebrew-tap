@@ -2,25 +2,25 @@ class Easyharness < Formula
   desc "Thin, git-native harness CLI for human-steered, agent-executed work"
   homepage "https://github.com/catu-ai/easyharness"
   license "MIT"
-  version "0.8.0"
+  version "0.9.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/catu-ai/easyharness/releases/download/v0.8.0/easyharness_v0.8.0_darwin_arm64.zip"
-      sha256 "508636d451341d1071e63d12250c78c72b6e62ab4e9d2fa25ae978fd1519463f"
+      url "https://github.com/catu-ai/easyharness/releases/download/v0.9.0/easyharness_v0.9.0_darwin_arm64.zip"
+      sha256 "1e504a7a83c7aaf1a21c97dfdae576189a34d69769a542ec77f0f5676401dbcb"
     else
-      url "https://github.com/catu-ai/easyharness/releases/download/v0.8.0/easyharness_v0.8.0_darwin_amd64.zip"
-      sha256 "8352287e539a8da2fc60acd6d5fb5e10b38b3bfb537f409bd2d4436679566330"
+      url "https://github.com/catu-ai/easyharness/releases/download/v0.9.0/easyharness_v0.9.0_darwin_amd64.zip"
+      sha256 "38bcbd7ebf82594700789f3a3888a68684ba314dbf9ca9da80444a1a4db7e168"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/catu-ai/easyharness/releases/download/v0.8.0/easyharness_v0.8.0_linux_arm64.zip"
-      sha256 "2502de2b9dc4792427573fafaccf575cf2af78aca830ac374d62135ff14ccb9f"
+      url "https://github.com/catu-ai/easyharness/releases/download/v0.9.0/easyharness_v0.9.0_linux_arm64.zip"
+      sha256 "be04e4a5c372b837badea1c3aa72268220833cfb607bbe6800b2799d9f8a0402"
     else
-      url "https://github.com/catu-ai/easyharness/releases/download/v0.8.0/easyharness_v0.8.0_linux_amd64.zip"
-      sha256 "992b07eef47ea8ced5ad3767c84a794650e11450a6e9b31cc8ba67beae5acde0"
+      url "https://github.com/catu-ai/easyharness/releases/download/v0.9.0/easyharness_v0.9.0_linux_amd64.zip"
+      sha256 "37addedd1da23c389178d5a7f8f27f43431b63d0d440fb35410ac5a4c0874d24"
     end
   end
 
